@@ -17,7 +17,7 @@ pipeline {
       agent{ label 'app-server'}
       steps{
         sh '''
-           mvn clean build
+           mvn clean install
 
         '''
       }
